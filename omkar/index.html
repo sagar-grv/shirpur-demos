@@ -1,142 +1,291 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='#13403c'/%3E%3Ccircle cx='32' cy='32' r='12' fill='white'/%3E%3C/svg%3E">
-<meta name="theme-color" content="#13403c">
-<meta property="og:title" content="Omkar Dental Clinic, Shirpur">
-<meta property="og:description" content="Book on WhatsApp in one tap - services, directions and hours on one page.">
-<meta property="og:type" content="website">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Omkar Multispeciality Dental Clinic, Shirpur - Sample Design</title>
-<meta name="description" content="Omkar Multispeciality Dental Clinic, Shirpur. Sample design.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dentist","name":"Omkar Multispeciality Dental Clinic","address":{"@type":"PostalAddress","addressLocality":"Shirpur","addressRegion":"Maharashtra","postalCode":"425405","addressCountry":"IN"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"262"}}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="description" content="Sample one-page website concept for Omkar Multispeciality Dental Clinic, Shirpur. Treatments, WhatsApp booking, directions and hours.">
+<meta name="theme-color" content="#0b3c3a">
+<meta property="og:title" content="Omkar Multispeciality Dental Clinic, Shirpur">
+<meta property="og:description" content="Dental care that treats you like family. Book on WhatsApp in one tap.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%230d6e6e'/><path d='M30 32c-6 0-10 5-10 12 0 12 7 26 11 26 3 0 3-8 6-8h6c3 0 3 8 6 8 4 0 11-14 11-26 0-7-4-12-10-12-5 0-7 3-10 3s-5-3-10-3z' fill='white'/></svg>">
 <style>
-:root{--paper:#faf7f1;--ink:#13403c;--gold:#d99a4e;--line:#e3dccd;--mut:#4c615e}
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font-family:'Inter',sans-serif;line-height:1.65;padding-bottom:76px}
-.bar{background:var(--ink);color:#f3ead9;text-align:center;padding:9px 14px;font-size:13px;letter-spacing:.02em}
-header.top{position:sticky;top:0;z-index:20;background:rgba(250,247,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav{max-width:1080px;margin:0 auto;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:14px}
-nav .logo{font-family:'Rozha One',serif;font-size:20px;white-space:nowrap}
-nav .right{display:flex;align-items:center;gap:14px}
-nav a.wa{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:600;border-bottom:1px solid var(--gold);white-space:nowrap}
+:root{
+  --teal:#0d6e6e; --deep:#083635; --mint:#e7f4f2; --gold:#d9a441;
+  --ink:#14201f; --mut:#5a6b69; --line:#dce8e6; --card:#ffffff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:#fbfdfd;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,.serif{font-family:Georgia,'Times New Roman',serif}
 
-.hero{max-width:1080px;margin:0 auto;padding:72px 24px 60px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
-.kicker{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;font-weight:600}
-h1{font-family:'Fraunces','Rozha One',serif;font-weight:300;font-size:clamp(40px,6.4vw,64px);line-height:1.12;margin-bottom:22px;letter-spacing:-.01em}
-h1 em{font-style:normal;color:var(--gold)}
-.hero p.sub{font-size:18px;max-width:46ch;margin-bottom:28px;color:var(--mut)}
-.hero p.sub b{color:var(--ink);font-weight:600}
-.trust{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:32px}
-.trust .ti{display:flex;flex-direction:column}
-.trust b{font-family:'Fraunces',serif;font-weight:600;font-size:22px}
-.trust span{font-size:13px;color:var(--mut)}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;text-decoration:none;font-weight:600;padding:15px 28px;border-radius:6px;font-size:15.5px;transition:transform .18s ease,box-shadow .18s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(19,64,60,.2)}
-.btn.solid{background:var(--ink);color:#fff}
-.btn.ghost{border:1.5px solid var(--ink);color:var(--ink)}
-.hero svg{width:100%;height:auto;animation:float 7s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-section{max-width:1080px;margin:0 auto;padding:64px 24px}
-label.sec{display:block;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:12px}
-h2{font-family:'Fraunces','Rozha One',serif;font-weight:300;font-size:clamp(28px,3.6vw,40px);margin-bottom:10px;letter-spacing:-.01em}
-h2+.sub2{color:var(--mut);font-size:16.5px;margin-bottom:36px;max-width:56ch}
-.treat{border-top:1px solid var(--line)}
-.treat a{display:grid;grid-template-columns:52px 1fr auto;gap:18px;align-items:baseline;padding:20px 8px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line);transition:background .15s,padding-left .2s}
-.treat a:hover{background:#f3ede0;padding-left:16px}
-.treat .num{font-family:'Fraunces',serif;font-weight:300;color:var(--gold);font-size:15px}
-.treat .t{font-size:18px;font-weight:600}
-.treat .d{color:var(--mut);font-size:14px;text-align:right}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.steps div{background:var(--paper);padding:28px 24px}
-.steps .n{font-family:'Fraunces',serif;font-weight:300;font-size:30px;color:var(--gold);display:block;margin-bottom:10px}
-.steps b{display:block;font-size:16.5px;margin-bottom:6px}
-.steps span{font-size:14.5px;color:var(--mut)}
-.info{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.info div{background:var(--paper);padding:26px 24px}
-.info b{display:block;font-size:16.5px;margin-bottom:8px}
-.info span{font-size:14.5px;color:var(--mut)}
-.loc{background:var(--ink);color:#f3ead9;border-radius:14px;padding:56px 44px;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center}
-.loc label.sec{color:var(--gold)}
-.loc h2{color:#fff;margin-bottom:14px}
-.loc p{max-width:54ch;opacity:.88;font-size:16px}
-.loc .btn{background:var(--gold);color:#23180a;white-space:nowrap}
-.foot{text-align:center;color:#8a9895;font-size:13px;padding:40px 20px 48px;line-height:1.8}
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:10px 14px;background:rgba(250,247,241,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
-.sticky a{flex:1;text-align:center;padding:13px 10px}
-.rv{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
-.rv.in{opacity:1;transform:none}
-@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:48px;gap:32px}.hero svg{max-width:300px;margin:0 auto}.steps,.info{grid-template-columns:1fr}.loc{grid-template-columns:1fr;padding:40px 26px}.treat a{grid-template-columns:40px 1fr}.treat .d{display:none}section{padding:48px 20px}}
-@media(min-width:861px){.sticky{display:none}body{padding-bottom:0}}
-.hero{background:radial-gradient(55% 45% at 82% 8%,rgba(217,154,78,.13),transparent)}
-.btn.solid{background:linear-gradient(135deg,#13403c,#1e5b55);box-shadow:0 8px 18px rgba(19,64,60,.22)}
-.treat a .t{transition:color .15s}.treat a:hover .t{color:#b3782f}
-.steps div:hover{background:#f6f0e3}
-</style></head><body>
-<div class="bar"><span>Sample design - not the clinic's live website yet</span></div>
-<header class="top"><nav>
-<span class="logo">Omkar Dental</span>
-<div class="right"><a class="wa" href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20have%20a%20question.">WhatsApp →</a>
-</div>
-</nav></header>
-<section class="hero">
-<div>
-<div class="kicker">Shirpur · Multispeciality Dental Clinic</div>
-<h1>Dental care that treats you <em>like family.</em></h1>
-<p class="sub">From check-ups to implants, every treatment under one roof - in a calm, spotless clinic on Shirpur's main road.</p>
-<div class="trust">
-<div class="ti"><b>5.0 ★</b><span>Google rating</span></div>
-<div class="ti"><b>262</b><span>Google reviews</span></div>
-<div class="ti"><b>6+</b><span>treatment types</span></div>
-</div>
-<div class="cta"><a class="btn solid" href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20book%20an%20appointment.">Book on WhatsApp</a><a class="btn ghost" href="tel:+919960685996">Call the clinic</a></div>
-</div>
-<div><svg viewBox="0 0 320 300" fill="none" role="img" aria-label="Smile illustration">
-<circle cx="160" cy="150" r="118" stroke="#d99a4e" stroke-width="1.5" stroke-dasharray="4 7"/>
-<path d="M96 128 q64 78 128 0" stroke="#13403c" stroke-width="7" stroke-linecap="round"/>
-<path d="M118 96 q14 -18 30 -4 M172 92 q16 -14 30 4" stroke="#13403c" stroke-width="6" stroke-linecap="round"/>
-<path d="M226 74 l7 16 16 7 -16 7 -7 16 -7 -16 -16 -7 16 -7z" fill="#d99a4e"/>
-<circle cx="88" cy="196" r="5" fill="#d99a4e"/><circle cx="246" cy="206" r="4" fill="#13403c"/>
-<path d="M70 150 q-12 6 -10 20 M252 140 q14 4 12 20" stroke="#d99a4e" stroke-width="4" stroke-linecap="round"/>
-</svg></div>
-</section>
-<section class="rv"><label class="sec">Treatments</label>
-<h2>Everything your smile needs</h2>
-<p class="sub2">One clinic, every treatment. Tap any service to ask about it on WhatsApp.</p>
-<div class="treat">
-<a href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20know%20the%20rate%20for%20Check-up%20%26%20cleaning."><span class="num">01</span><span class="t">Check-up &amp; cleaning</span><span class="d">Regular care &amp; scaling</span></a>
-<a href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20know%20the%20rate%20for%20Fillings%20%26%20root%20canal."><span class="num">02</span><span class="t">Fillings &amp; root canal</span><span class="d">Pain-free treatment</span></a>
-<a href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20know%20the%20rate%20for%20Braces%20%26%20aligners."><span class="num">03</span><span class="t">Braces &amp; aligners</span><span class="d">Straighten your smile</span></a>
-<a href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20know%20the%20rate%20for%20Dental%20implants."><span class="num">04</span><span class="t">Dental implants</span><span class="d">Replace missing teeth</span></a>
-<a href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20know%20the%20rate%20for%20Kids%27%20dentistry."><span class="num">05</span><span class="t">Kids' dentistry</span><span class="d">Gentle with children</span></a>
-<a href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20know%20the%20rate%20for%20Emergency%20care."><span class="num">06</span><span class="t">Emergency care</span><span class="d">Tooth pain? Message first</span></a>
-</div>
-<p style="font-size:13px;color:#8a9895;margin-top:14px">Sample content. The real service list will be filled in with the clinic.</p>
-</section>
-<section class="rv"><label class="sec">How it works</label>
-<h2>Booking takes one message</h2>
-<p class="sub2">No app, no waiting on hold. Three steps and your visit is fixed.</p>
-<div class="steps">
-<div><span class="n">1</span><b>Message on WhatsApp</b><span>Tell the clinic what you need - a tooth problem, a check-up, anything.</span></div>
-<div><span class="n">2</span><b>Get your time slot</b><span>The clinic replies with a confirmed appointment time.</span></div>
-<div><span class="n">3</span><b>Walk in</b><span>Visit at your time. No queue, no waiting room crowd.</span></div>
-</div>
-</section>
-<section class="rv"><label class="sec">Visit</label>
-<h2>Before you come</h2>
-<p class="sub2">Everything you need to plan your visit, in one place.</p>
-<div class="info">
-<div><b>Address</b><span>Omkar Heights, Main Road, opp. Radha Hospital, near Bus Stand, Shirpur</span></div>
-<div><b>Appointments</b><span>Message on WhatsApp, get your time right away</span></div>
-<div><b>Hours</b><span>[To be confirmed with the clinic]</span></div>
-</div>
-</section>
-<section class="rv"><div class="loc">
-<div><label class="sec">Find us</label>
-<h2>Two minutes from the bus stand</h2>
-<p>Omkar Heights, Plot No. 10, Main Road, opposite Radha Hospital, near Bus Stand, Shirpur 425405. An easy walk from anywhere in town.</p></div>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&query=OMKAR+MULTISPECIALITY+DENTAL+CLINIC%2C+SHIRPUR&query_place_id=ChIJKRzl-EMt3zsRzgLYwo0CLMM">Open in Maps →</a>
+/* reveal animation */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}*{animation:none!important}}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:#fffffff0;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--deep)}
+.brand svg{width:30px;height:30px}
+nav .wa{background:var(--teal);color:#fff;padding:9px 16px;border-radius:99px;text-decoration:none;font-size:14px;font-weight:600;transition:transform .2s,box-shadow .2s}
+nav .wa:hover{transform:translateY(-1px);box-shadow:0 6px 16px #0d6e6e44}
+
+/* hero */
+.hero{background:radial-gradient(900px 500px at 85% -10%,#12514e 0%,var(--deep) 55%);color:#fff;overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;padding:64px 20px 72px}
+.hero .tag{display:inline-block;font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:#9fd8d2;font-weight:700}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:14px 0 12px}
+.hero h1 em{font-style:normal;color:#7fd6cd}
+.hero p{color:#cfe4e1;font-size:17px;max-width:46ch}
+.ctas{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:99px;text-decoration:none;font-weight:700;font-size:15px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:#25d366;color:#08301a;box-shadow:0 8px 24px #25d36640}
+.btn-call{background:#ffffff14;color:#fff;border:1px solid #ffffff44}
+.chips{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.chip{background:#ffffff12;border:1px solid #ffffff2a;border-radius:12px;padding:8px 14px;font-size:13px;color:#e6f3f1}
+.chip b{display:block;font-size:17px;color:#fff;font-family:Georgia,serif}
+
+/* hero illustration */
+.hero-art{position:relative;display:flex;justify-content:center}
+.hero-art svg{width:100%;max-width:380px;height:auto}
+.float1{animation:floaty 5s ease-in-out infinite}
+.float2{animation:floaty 6s ease-in-out .8s infinite}
+.float3{animation:floaty 7s ease-in-out 1.6s infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+
+/* marquee */
+.marq{background:var(--teal);color:#fff;overflow:hidden;padding:12px 0;white-space:nowrap}
+.marq .track{display:inline-block;animation:scroll 26s linear infinite}
+.marq span{margin:0 22px;font-size:14px;font-weight:600;letter-spacing:.5px}
+.marq i{font-style:normal;color:#9fd8d2;margin-right:22px}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:72px 0}
+.sec-tag{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--teal);font-weight:700}
+.sec-title{font-size:clamp(24px,3.4vw,34px);color:var(--deep);margin:8px 0 6px}
+.sec-sub{color:var(--mut);max-width:60ch}
+
+/* treatments grid */
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;text-decoration:none;color:inherit;display:block;transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden}
+.tcard:hover{transform:translateY(-5px);box-shadow:0 14px 34px #0d6e6e1f;border-color:var(--teal)}
+.tcard .ic{width:52px;height:52px;border-radius:14px;background:var(--mint);display:flex;align-items:center;justify-content:center;margin-bottom:14px;transition:transform .3s}
+.tcard:hover .ic{transform:scale(1.1) rotate(-4deg)}
+.tcard h3{font-size:17px;color:var(--deep);font-family:Georgia,serif}
+.tcard p{font-size:13.5px;color:var(--mut);margin-top:4px}
+.tcard .ask{position:absolute;top:18px;right:18px;font-size:12px;font-weight:700;color:var(--teal);opacity:0;transition:opacity .25s}
+.tcard:hover .ask{opacity:1}
+
+/* counters */
+.counts{background:var(--deep);color:#fff;padding:56px 0}
+.counts .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.count b{font-family:Georgia,serif;font-size:clamp(30px,4.5vw,44px);display:block;color:#7fd6cd}
+.count span{font-size:14px;color:#b9d4d0}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px;counter-reset:st}
+.step{background:var(--mint);border-radius:18px;padding:26px;position:relative}
+.step:before{counter-increment:st;content:counter(st,decimal-leading-zero);font-family:Georgia,serif;font-size:30px;color:var(--teal);opacity:.5}
+.step h3{margin:10px 0 6px;font-size:17px;color:var(--deep)}
+.step p{font-size:14px;color:var(--mut)}
+
+/* gallery (illustration tiles) */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:32px}
+.tile{border-radius:16px;aspect-ratio:1;display:flex;align-items:center;justify-content:center;transition:transform .3s}
+.tile:hover{transform:scale(1.04)}
+.tile svg{width:56%;height:56%}
+
+/* faq */
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:12px}
+summary{font-weight:700;color:var(--deep);cursor:pointer;list-style:none;position:relative;padding-right:28px;font-size:15.5px}
+summary:after{content:'+';position:absolute;right:0;top:-2px;font-size:22px;color:var(--teal);transition:transform .25s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{margin-top:10px;color:var(--mut);font-size:14.5px}
+
+/* final cta */
+.final{background:radial-gradient(700px 400px at 50% 0%,#12514e,var(--deep));color:#fff;text-align:center;padding:72px 20px}
+.final h2{font-size:clamp(24px,3.6vw,36px)}
+.final p{color:#cfe4e1;margin:10px auto 24px;max-width:52ch}
+
+footer{padding:28px 0 90px;font-size:13px;color:var(--mut);text-align:center}
+
+/* sticky wa */
+.sticky{position:fixed;right:16px;bottom:16px;z-index:60;background:#25d366;color:#08301a;border-radius:99px;padding:13px 20px;font-weight:700;text-decoration:none;font-size:14.5px;box-shadow:0 10px 26px #0003;display:flex;align-items:center;gap:8px;transition:transform .2s}
+.sticky:hover{transform:scale(1.05)}
+
+.banner{background:var(--gold);color:#3d2b05;text-align:center;font-size:13px;font-weight:600;padding:7px 12px}
+
+@media(max-width:820px){
+  .hero .wrap{grid-template-columns:1fr;padding:44px 20px 56px}
+  .hero-art{order:-1}
+  .hero-art svg{max-width:250px}
+  .tgrid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr}
+  .counts .wrap{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .gal{grid-template-columns:1fr 1fr}
+  section{padding:52px 0}
+}
+@media(max-width:520px){.tgrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="banner">Sample design - not the clinic's live website yet</div>
+
+<nav><div class="wrap">
+  <span class="brand">
+    <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#0d6e6e"/><path d="M30 32c-6 0-10 5-10 12 0 12 7 26 11 26 3 0 3-8 6-8h6c3 0 3 8 6 8 4 0 11-14 11-26 0-7-4-12-10-12-5 0-7 3-10 3s-5-3-10-3z" fill="#fff"/></svg>
+    Omkar Dental
+  </span>
+  <a class="wa" href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20have%20a%20question.">WhatsApp</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="rv on">
+    <span class="tag">Shirpur · Multispeciality Dental Clinic</span>
+    <h1>Dental care that treats you <em>like family.</em></h1>
+    <p>From check-ups to implants, every treatment under one roof - in a calm, spotless clinic on Shirpur's main road.</p>
+    <div class="ctas">
+      <a class="btn btn-wa" href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20book%20an%20appointment.">Book on WhatsApp</a>
+      <a class="btn btn-call" href="tel:+919960685996">Call the clinic</a>
+    </div>
+    <div class="chips">
+      <div class="chip"><b data-count="5" data-dec="1">0</b>Google rating</div>
+      <div class="chip"><b data-count="262">0</b>Google reviews</div>
+      <div class="chip"><b data-count="6" data-suf="+">0</b>Treatment types</div>
+    </div>
+  </div>
+  <div class="hero-art">
+    <svg viewBox="0 0 400 400" fill="none">
+      <circle cx="200" cy="200" r="170" fill="#ffffff08"/>
+      <circle cx="200" cy="200" r="130" fill="#ffffff0d"/>
+      <g class="float1">
+        <path d="M150 120c-22 0-38 19-38 45 0 45 26 98 42 98 11 0 11-30 23-30h26c12 0 12 30 23 30 16 0 42-53 42-98 0-26-16-45-38-45-19 0-26 11-40 11s-21-11-40-11z" fill="#fff"/>
+        <path d="M150 120c-22 0-38 19-38 45 0 45 26 98 42 98 11 0 11-30 23-30h26c12 0 12 30 23 30 16 0 42-53 42-98 0-26-16-45-38-45-19 0-26 11-40 11s-21-11-40-11z" stroke="#7fd6cd" stroke-width="4"/>
+        <path d="M150 150c8-8 20-10 28-4" stroke="#0d6e6e" stroke-width="6" stroke-linecap="round" class="pulse"/>
+      </g>
+      <g class="float2"><circle cx="310" cy="120" r="26" fill="#25d36622" stroke="#25d366" stroke-width="3"/><path d="M301 120l6 6 12-12" stroke="#25d366" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+      <g class="float3"><rect x="62" y="250" width="52" height="52" rx="14" fill="#d9a44122" stroke="#d9a441" stroke-width="3"/><path d="M76 276l12-12M76 264l12 12M88 264l12 12M88 276l12-12" stroke="#d9a441" stroke-width="3" stroke-linecap="round"/></g>
+      <g class="float2"><path d="M315 270l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#7fd6cd" class="pulse"/></g>
+    </svg>
+  </div>
+</div></header>
+
+<div class="marq"><div class="track">
+  <span>Check-up &amp; cleaning</span><i>·</i><span>Fillings &amp; root canal</span><i>·</i><span>Braces &amp; aligners</span><i>·</i><span>Dental implants</span><i>·</i><span>Kids' dentistry</span><i>·</i><span>Emergency care</span><i>·</i>
+  <span>Check-up &amp; cleaning</span><i>·</i><span>Fillings &amp; root canal</span><i>·</i><span>Braces &amp; aligners</span><i>·</i><span>Dental implants</span><i>·</i><span>Kids' dentistry</span><i>·</i><span>Emergency care</span><i>·</i>
+</div></div>
+
+<section id="treatments"><div class="wrap">
+  <div class="rv"><span class="sec-tag">Treatments</span>
+  <h2 class="sec-title">Everything your smile needs</h2>
+  <p class="sec-sub">One clinic, every treatment. Tap any card to ask about it on WhatsApp.</p></div>
+  <div class="tgrid">
+    <a class="tcard rv" href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20know%20the%20rate%20for%20Check-up%20%26%20cleaning.">
+      <span class="ask">Ask rate</span>
+      <div class="ic"><svg width="30" height="30" viewBox="0 0 30 30"><path d="M9 4C6 4 4 6.5 4 9.5 4 16 7.5 23 9.7 23c1.6 0 1.6-4.5 3.4-4.5h3.8c1.8 0 1.8 4.5 3.4 4.5C22.5 23 26 16 26 9.5 26 6.5 24 4 21 4c-2.8 0-3.8 1.6-6 1.6S11.8 4 9 4z" fill="none" stroke="#0d6e6e" stroke-width="2"/><circle cx="11" cy="10" r="1.6" fill="#0d6e6e"/><circle cx="19" cy="10" r="1.6" fill="#0d6e6e"/></svg></div>
+      <h3>Check-up &amp; cleaning</h3><p>Regular care &amp; scaling</p></a>
+    <a class="tcard rv" href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20know%20the%20rate%20for%20Fillings%20%26%20root%20canal.">
+      <span class="ask">Ask rate</span>
+      <div class="ic"><svg width="30" height="30" viewBox="0 0 30 30"><path d="M9 4C6 4 4 6.5 4 9.5 4 16 7.5 23 9.7 23c1.6 0 1.6-4.5 3.4-4.5h3.8c1.8 0 1.8 4.5 3.4 4.5C22.5 23 26 16 26 9.5 26 6.5 24 4 21 4c-2.8 0-3.8 1.6-6 1.6S11.8 4 9 4z" fill="none" stroke="#0d6e6e" stroke-width="2"/><path d="M15 5.6V13m0 0-3 5m3-5 3 5" stroke="#d9a441" stroke-width="2" stroke-linecap="round"/></svg></div>
+      <h3>Fillings &amp; root canal</h3><p>Pain-free treatment</p></a>
+    <a class="tcard rv" href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20know%20the%20rate%20for%20Braces%20%26%20aligners.">
+      <span class="ask">Ask rate</span>
+      <div class="ic"><svg width="30" height="30" viewBox="0 0 30 30"><path d="M4 15h22" stroke="#0d6e6e" stroke-width="2" stroke-linecap="round"/><rect x="6" y="12" width="5" height="6" rx="1.5" fill="none" stroke="#0d6e6e" stroke-width="2"/><rect x="12.5" y="12" width="5" height="6" rx="1.5" fill="none" stroke="#0d6e6e" stroke-width="2"/><rect x="19" y="12" width="5" height="6" rx="1.5" fill="none" stroke="#0d6e6e" stroke-width="2"/><circle cx="8.5" cy="15" r="1" fill="#d9a441"/><circle cx="15" cy="15" r="1" fill="#d9a441"/><circle cx="21.5" cy="15" r="1" fill="#d9a441"/></svg></div>
+      <h3>Braces &amp; aligners</h3><p>Straighten your smile</p></a>
+    <a class="tcard rv" href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20know%20the%20rate%20for%20Dental%20implants.">
+      <span class="ask">Ask rate</span>
+      <div class="ic"><svg width="30" height="30" viewBox="0 0 30 30"><path d="M9 4C6 4 4 6.5 4 9.5 4 13 6 17.5 8 20l14-1c2-2.5 4-7 4-10.5C26 6.5 24 4 21 4c-2.8 0-3.8 1.6-6 1.6S11.8 4 9 4z" fill="none" stroke="#0d6e6e" stroke-width="2"/><path d="M12 22v5m6-6v5m-8-3h10" stroke="#d9a441" stroke-width="2" stroke-linecap="round"/></svg></div>
+      <h3>Dental implants</h3><p>Replace missing teeth</p></a>
+    <a class="tcard rv" href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20know%20the%20rate%20for%20Kids%27%20dentistry.">
+      <span class="ask">Ask rate</span>
+      <div class="ic"><svg width="30" height="30" viewBox="0 0 30 30"><path d="M10 7c-2.5 0-4 2-4 4.5C6 16 8.5 21 10.2 21c1.3 0 1.3-3.6 2.8-3.6h4c1.5 0 1.5 3.6 2.8 3.6C21.5 21 24 16 24 11.5 24 9 22.5 7 20 7c-2.2 0-3 1.3-5 1.3S12.2 7 10 7z" fill="none" stroke="#0d6e6e" stroke-width="2"/><path d="M18 3l1.2 2.4L21.6 6.6l-2.4 1.2L18 10.2l-1.2-2.4-2.4-1.2 2.4-1.2z" fill="#d9a441"/></svg></div>
+      <h3>Kids' dentistry</h3><p>Gentle with children</p></a>
+    <a class="tcard rv" href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20know%20the%20rate%20for%20Emergency%20care.">
+      <span class="ask">Ask rate</span>
+      <div class="ic"><svg width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="11" fill="none" stroke="#c2451e" stroke-width="2"/><path d="M15 9v6l4 3" stroke="#c2451e" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg></div>
+      <h3>Emergency care</h3><p>Tooth pain? Message first</p></a>
+  </div>
+  <p style="margin-top:18px;font-size:13px;color:var(--mut)">Sample content. The real service list will be filled in with the clinic.</p>
 </div></section>
-<div class="sticky"><a class="btn solid" href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20have%20a%20question.">WhatsApp</a><a class="btn ghost" href="tel:+919960685996">Call</a></div>
-<footer class="foot"><span>Sample design prepared free for Omkar Multispeciality Dental Clinic · Built from public Google listing data only · Phone number will be confirmed with the owner</span></footer>
-<script>const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el));</script>
+
+<section class="counts"><div class="wrap">
+  <div class="count rv"><b data-count="262">0</b><span>Google reviews</span></div>
+  <div class="count rv"><b data-count="5" data-dec="1">0</b><span>average rating</span></div>
+  <div class="count rv"><b data-count="1">0</b><span>clinic, every treatment</span></div>
+</div></section>
+
+<section id="visit"><div class="wrap">
+  <div class="rv"><span class="sec-tag">How it works</span>
+  <h2 class="sec-title">Booking takes one message</h2></div>
+  <div class="steps">
+    <div class="step rv"><h3>Message on WhatsApp</h3><p>Tell us what's troubling you, or just ask for a check-up slot.</p></div>
+    <div class="step rv"><h3>Get your time</h3><p>The clinic confirms your appointment time right on WhatsApp.</p></div>
+    <div class="step rv"><h3>Walk in</h3><p>Come at your time. No long waiting room queues.</p></div>
+  </div>
+</div></section>
+
+<section id="care" style="background:var(--mint);padding-top:56px;padding-bottom:56px"><div class="wrap">
+  <div class="rv"><span class="sec-tag">Care, at a glance</span>
+  <h2 class="sec-title">What a visit feels like</h2></div>
+  <div class="gal">
+    <div class="tile rv" style="background:#fff"><svg viewBox="0 0 60 60"><path d="M18 12c-7 0-12 6-12 14 0 14 8 30 13.4 30 4 0 4-11 6.6-11h8c2.6 0 2.6 11 6.6 11C46 56 54 40 54 26c0-8-5-14-12-14-5.6 0-7.6 3.2-12 3.2S23.6 12 18 12z" fill="none" stroke="#0d6e6e" stroke-width="2.5"/><path d="M20 24c3-3 7.6-4 11-1.4" stroke="#d9a441" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg></div>
+    <div class="tile rv" style="background:#0d6e6e14"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="20" fill="none" stroke="#0d6e6e" stroke-width="2.5"/><path d="M30 19v11l8 5" stroke="#0d6e6e" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg></div>
+    <div class="tile rv" style="background:#d9a44118"><svg viewBox="0 0 60 60"><path d="M30 10l5.4 11.4L48 23l-9 9 2 12.6L30 39l-11 5.6L21 32l-9-9 12.6-1.6z" fill="none" stroke="#d9a441" stroke-width="2.5" stroke-linejoin="round"/></svg></div>
+    <div class="tile rv" style="background:#fff"><svg viewBox="0 0 60 60"><path d="M30 52s-18-10.4-18-23a10 10 0 0 1 18-6 10 10 0 0 1 18 6c0 12.6-18 23-18 23z" fill="none" stroke="#0d6e6e" stroke-width="2.5" stroke-linejoin="round"/></svg></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="rv"><span class="sec-tag">Questions</span>
+  <h2 class="sec-title">Before your first visit</h2></div>
+  <div class="rv">
+  <details><summary>How do I book an appointment?</summary><p>Tap any WhatsApp button on this page - the message is already typed for you. Send it, and the clinic confirms your time.</p></details>
+  <details><summary>Do you handle dental emergencies?</summary><p>Yes. For sudden pain or a broken tooth, message on WhatsApp first so the clinic can guide you right away.</p></details>
+  <details><summary>What should I bring for my first visit?</summary><p>Just yourself and any old X-rays or prescriptions if you have them. The first visit includes an examination and consultation.</p></details>
+  <details><summary>Where is the clinic?</summary><p>On Shirpur's main road. Tap the directions link below to open Google Maps.</p></details>
+  </div>
+</div></section>
+
+<section class="final">
+  <h2 class="rv">Tooth pain shouldn't wait.</h2>
+  <p class="rv">One message is all it takes to book your visit at Omkar Multispeciality Dental Clinic, Shirpur.</p>
+  <div class="ctas rv" style="justify-content:center">
+    <a class="btn btn-wa" href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20book%20an%20appointment.">Book on WhatsApp</a>
+    <a class="btn btn-call" href="tel:+919960685996">Call +91 99606 85996</a>
+  </div>
+</section>
+
+<footer>
+  Sample design concept, built from the clinic's public Google listing. Not the clinic's official website.<br>
+  <a href="https://www.google.com/maps/search/Omkar+Multispeciality+Dental+Clinic+Shirpur" style="color:var(--teal)">Open in Google Maps</a>
+</footer>
+
+<a class="sticky" href="https://wa.me/919960685996?text=Hi%20Omkar%20Dental%20Clinic%21%20I%20saw%20your%20website%20and%20have%20a%20question.">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="#08301a"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.3 1.2z"/></svg>
+  WhatsApp
+</a>
+
+<script>
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target);
+    e.target.querySelectorAll('[data-count]').forEach(runCount);
+  }
+}), {threshold:.18});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+function runCount(el){
+  if (el.dataset.done) return; el.dataset.done = 1;
+  const t = parseFloat(el.dataset.count), dec = +(el.dataset.dec||0), suf = el.dataset.suf||'';
+  const t0 = performance.now(), dur = 1400;
+  (function f(now){ const p = Math.min((now-t0)/dur,1), v = t*(1-Math.pow(1-p,3));
+    el.textContent = v.toFixed(dec) + suf;
+    if (p<1) requestAnimationFrame(f); })(t0);
+}
+</script>
 </body></html>

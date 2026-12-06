@@ -1,0 +1,99 @@
+<!doctype html><html lang="mr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D29 Fitness Club - नमुना डिझाइन</title>
+<meta name="description" content="D29 Fitness Club, Shirpur. Sample design.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ExerciseGym","name":"D29 Fitness Club","address":{"@type":"PostalAddress","addressLocality":"Shirpur","addressRegion":"Maharashtra","postalCode":"425405","addressCountry":"IN"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"93"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Anek+Devanagari:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0f12;--ink:#f5f4ef;--acid:#ff5c1f;--mut:#9aa0a8;--card:#17191e}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Anek Devanagari',sans-serif;line-height:1.6;padding-bottom:78px}
+.bar{background:var(--acid);color:#160903;text-align:center;padding:9px 14px;font-size:13.5px;font-weight:600}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.hero{position:relative;padding:64px 0 40px;overflow:hidden}
+.hero .tag{font-weight:800;letter-spacing:.22em;color:var(--acid);font-size:14px;margin-bottom:14px}
+h1{font-family:'Anton',sans-serif;font-size:clamp(46px,9vw,110px);line-height:.98;text-transform:uppercase;letter-spacing:.01em}
+h1 span{color:var(--acid)}
+.hero p.sub{margin:22px 0 26px;max-width:46ch;font-size:17.5px;color:#d7d9dc}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:34px}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:15px 28px;font-size:16px;letter-spacing:.03em;transition:transform .15s ease,box-shadow .15s ease;transform:skewX(-4deg)}
+.btn>*{display:inline-block;transform:skewX(4deg)}
+.btn:hover{transform:skewX(-4deg) translateY(-3px);box-shadow:0 10px 24px rgba(255,92,31,.25)}
+.btn.solid{background:var(--acid);color:#160903}
+.btn.ghost{border:2px solid var(--ink);color:var(--ink)}
+.stats{display:flex;gap:0;border:1px solid #2a2d33;margin-top:10px}
+.stats div{flex:1;padding:20px 14px;border-right:1px solid #2a2d33;text-align:center}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:'Anton',sans-serif;font-size:34px;color:var(--acid);font-weight:400}
+.stats span{font-size:13.5px;color:var(--mut)}
+.marq{border-top:1px solid #2a2d33;border-bottom:1px solid #2a2d33;overflow:hidden;white-space:nowrap;padding:12px 0;margin:36px 0 0}
+.marq div{display:inline-block;animation:m 18s linear infinite;font-family:'Anton',sans-serif;font-size:15px;letter-spacing:.14em;color:#565b63;text-transform:uppercase}
+@keyframes m{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:54px 0}
+h2{font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(30px,4.6vw,48px);text-transform:uppercase;margin-bottom:26px}
+h2 i{font-style:normal;color:var(--acid)}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2px;background:#2a2d33}
+.feat div{background:var(--card);padding:26px 22px;transition:background .2s}
+.feat div:hover{background:#1e2126}
+.feat b{display:block;font-size:19px;margin-bottom:6px}
+.feat span{color:var(--mut);font-size:14.5px}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.plan{border:1px solid #2a2d33;padding:26px 22px;position:relative;transition:border-color .2s,transform .2s}
+.plan:hover{border-color:var(--acid);transform:translateY(-4px)}
+.plan h3{font-family:'Anton',sans-serif;font-weight:400;font-size:22px;letter-spacing:.04em;margin-bottom:4px}
+.plan .p{color:var(--acid);font-family:'Anton',sans-serif;font-size:26px;margin:10px 0 14px}
+.plan ul{list-style:none;color:var(--mut);font-size:14.5px}
+.plan li{padding:5px 0 5px 18px;position:relative}
+.plan li:before{content:"";position:absolute;left:0;top:12px;width:8px;height:8px;background:var(--acid);transform:rotate(45deg)}
+.loc{display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center;background:var(--card);padding:36px 30px;border-left:4px solid var(--acid)}
+.loc p{color:#d7d9dc}
+.foot{text-align:center;color:#565b63;font-size:13.5px;padding:34px 18px 42px}
+.sticky{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;padding:10px 14px;background:rgba(14,15,18,.95);border-top:1px solid #2a2d33}
+.sticky a{flex:1;text-align:center}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .55s ease,transform .55s ease}
+.rv.in{opacity:1;transform:none}
+.hero svg{position:absolute;right:-30px;top:40px;width:300px;opacity:.9}
+@media(max-width:860px){.plans{grid-template-columns:1fr}.loc{grid-template-columns:1fr}.hero svg{position:static;width:210px;display:block;margin:26px auto 0}.stats b{font-size:26px}}
+@media(min-width:861px){.sticky{display:none}body{padding-bottom:0}}
+</style></head><body>
+<div class="bar">नमुना डिझाइन - ही तुमची लाइव्ह वेबसाइट नाही · Sample design, not your live site</div>
+<header class="hero"><div class="wrap">
+<div class="tag">D29 FITNESS CLUB · SHIRPUR</div>
+<h1>घाम.<br>शिस्त.<br><span>निकाल.</span></h1>
+<p class="sub">शिरपूरचं एअर-कंडिशन्ड जिम. कार्डिओपासून फ्री वेट्सपर्यंत, योगा क्लासेसपर्यंत - सगळं एकाच छताखाली.</p>
+<div class="cta"><a class="btn solid" href="https://wa.me/918766893953"><span>WhatsApp वर फी विचारा</span></a><a class="btn ghost" href="tel:+918766893953"><span>कॉल करा</span></a></div>
+<div class="stats"><div><b>4.9★</b><span>Google रेटिंग</span></div><div><b>93</b><span>Google रिव्ह्यू</span></div><div><b>AC</b><span>संपूर्ण जिम</span></div></div>
+<svg viewBox="0 0 260 200" fill="none" role="img" aria-label="Dumbbell illustration">
+<g stroke="#ff5c1f" stroke-width="10" stroke-linecap="round"><path d="M60 70 v60 M90 55 v90 M170 55 v90 M200 70 v60"/><path d="M90 100 h80" stroke="#f5f4ef" stroke-width="12"/></g>
+<path d="M40 40 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6z" fill="#ff5c1f"/>
+</svg>
+</div>
+<div class="marq"><div>शिरपूरचं एअर-कंडिशन्ड जिम &nbsp;•&nbsp; D29 FITNESS CLUB &nbsp;•&nbsp; TRAIN HARD &nbsp;•&nbsp; STAY CONSISTENT &nbsp;•&nbsp; शिरपूरचं एअर-कंडिशन्ड जिम &nbsp;•&nbsp; D29 FITNESS CLUB &nbsp;•&nbsp; TRAIN HARD &nbsp;•&nbsp; STAY CONSISTENT &nbsp;•&nbsp;</div></div>
+</header>
+<section class="rv"><div class="wrap"><h2>काय मिळतं <i>?</i></h2>
+<div class="feat">
+<div><b>AC जिम फ्लोअर</b><span>उन्हाळ्यातही संतुलित तापमानात वर्कआउट</span></div>
+<div><b>कार्डिओ झोन</b><span>ट्रेडमिल आणि सायकल्स</span></div>
+<div><b>फ्री वेट्स</b><span>डम्बेल, बार्बेल, रॅक्स</span></div>
+<div><b>वेट मशीन्स</b><span>मार्गदर्शित स्ट्रेंथ ट्रेनिंग</span></div>
+<div><b>योगा क्लासेस</b><span>लवचिकता आणि रिकव्हरी</span></div>
+<div><b>पार्किंग आणि लॉकर्स</b><span>येणे-जाणे सोपे, सामान सुरक्षित</span></div>
+</div>
+<p style="font-size:13.5px;color:#565b63;margin-top:12px">नमुना मजकूर. खरी सुविधा-यादी मालकाकडून भरली जाईल.</p>
+</div></section>
+<section class="rv"><div class="wrap"><h2>मेम्बरशिप <i>प्लॅन्स</i></h2>
+<div class="plans">
+<div class="plan"><h3>मासिक</h3><div class="p">₹ - - -</div><ul><li>संपूर्ण जिम ऍक्सेस</li><li>सर्व उपकरणे</li></ul></div>
+<div class="plan"><h3>त्रैमासिक</h3><div class="p">₹ - - -</div><ul><li>मासिक प्लॅनचं सगळं</li><li>शिस्तीनं चालू राहा</li></ul></div>
+<div class="plan"><h3>वार्षिक</h3><div class="p">₹ - - -</div><ul><li>सर्वोत्तम किंमत</li><li>योगा क्लासेस समाविष्ट</li></ul></div>
+</div>
+<p style="font-size:13.5px;color:#565b63;margin-top:12px">फी आणि वेळा जिममालकाकडून भरल्या जातील - WhatsApp वर विचारा.</p>
+</div></section>
+<section class="rv"><div class="wrap"><div class="loc">
+<div><h2 style="margin-bottom:10px">कुठे <i>?</i></h2><p>गेट नं. 2, प्लॉट नं. 4, आर.सी. पटेल फार्मसी कॉलेज जवळ, शिरपूर 425405</p></div>
+<a class="btn solid" href="https://www.google.com/maps/search/?api=1&query=D29+FITNESS+CLUB&query_place_id=ChIJ3zDr39Mt3zsRUl4pWaSRrJY"><span>नकाशावर पहा</span></a>
+</div></div></section>
+<div class="sticky"><a class="btn solid" href="https://wa.me/918766893953"><span>WhatsApp</span></a><a class="btn ghost" href="tel:+918766893953"><span>कॉल</span></a></div>
+<footer class="foot">Sample design prepared free for D29 Fitness Club · Public Google listing data only · फी जिममालकाशी निश्चित केल्या जातील</footer>
+<script>const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el));</script>
+</body></html>

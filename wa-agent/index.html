@@ -1,9 +1,11 @@
-<!doctype html><html lang="mr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WhatsApp Agent Demo - Omkar Dental (simulation)</title>
-<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2325d366'/%3E%3Ccircle cx='32' cy='32' r='12' fill='white'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b141a">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0}
-body{font-family:'Mukta',system-ui,sans-serif;background:#0b141a;display:flex;flex-direction:column;align-items:center;min-height:100vh;padding:18px 12px}
+body{font-family:'Inter',system-ui,sans-serif;background:#0b141a;display:flex;flex-direction:column;align-items:center;min-height:100vh;padding:18px 12px}
 .note{max-width:420px;color:#aebac1;font-size:13px;text-align:center;margin-bottom:12px;line-height:1.5}
 .note b{color:#e9edef}
 .phone{width:100%;max-width:420px;background:#111b21;border-radius:22px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.5);display:flex;flex-direction:column;height:78vh;min-height:520px}
@@ -11,7 +13,6 @@ body{font-family:'Mukta',system-ui,sans-serif;background:#0b141a;display:flex;fl
 .av{width:42px;height:42px;border-radius:50%;background:#0b6e7f;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:600;font-size:18px}
 .hd .n{color:#e9edef;font-weight:600;font-size:16px}
 .hd .s{color:#8696a0;font-size:12.5px}
-.hd .s.on{color:#25d366}
 .chat{flex:1;overflow-y:auto;padding:16px 12px;background:#0b141a;background-image:radial-gradient(rgba(255,255,255,.025) 1px,transparent 1px);background-size:22px 22px}
 .msg{max-width:82%;padding:9px 12px;border-radius:10px;margin-bottom:8px;font-size:15px;line-height:1.45;position:relative;animation:pop .18s ease}
 @keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
@@ -31,28 +32,27 @@ body{font-family:'Mukta',system-ui,sans-serif;background:#0b141a;display:flex;fl
 .in button{background:#25d366;border:0;border-radius:50%;width:44px;height:44px;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .in button svg{width:20px;height:20px;fill:#0b141a}
 </style></head><body>
-<p class="note"><b>सिम्युलेशन डेमो</b> - हा खरा WhatsApp नाही. असा स्वयंचलित उत्तरदाता (agent) तुमच्या व्यवसायाच्या WhatsApp वर ग्राहकांच्या प्रश्नांना मराठीत उत्तर देईल. खाली बोटणं दाबा किंवा टायप करा.</p>
+<p class="note"><b>Simulation demo</b> - this is not real WhatsApp. An auto-reply agent like this answers your customers' questions on your business WhatsApp. Tap a button below or type a message.</p>
 <div class="phone">
-<div class="hd"><div class="av">ओं</div><div><div class="n">Omkar Dental Clinic</div><div class="s" id="st">online · auto-reply agent</div></div></div>
+<div class="hd"><div class="av">OD</div><div><div class="n">Omkar Dental Clinic</div><div class="s">online · auto-reply agent</div></div></div>
 <div class="chat"><div class="row" id="row"></div></div>
 <div class="chips" id="chips"></div>
-<div class="in"><input id="q" placeholder="मेसेज टायप करा..." autocomplete="off"><button id="send" aria-label="send"><svg viewBox="0 0 24 24"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></button></div>
+<div class="in"><input id="q" placeholder="Type a message..." autocomplete="off"><button id="send" aria-label="send"><svg viewBox="0 0 24 24"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></button></div>
 </div>
 <script>
 const B={
-name:"Omkar Dental Clinic",
-greet:"नमस्कार! Omkar Dental Clinic मध्ये स्वागत आहे. मी स्वयंचलित सहाय्यक आहे. वेळा, सेवा, रेट किंवा अपॉइंटमेंट बद्दल विचारा.",
-hours:"आमच्या वेळा: सकाळी 10 ते दुपारी 2 आणि संध्याकाळी 5 ते रात्री 9. रविवार सुट्टी. (नमुना मजकूर - खर्या वेळा क्लिनिककडून भरल्या जातील)",
-services:"आमच्या सेवा: तपासणी आणि क्लीनिंग, फिलिंग आणि रूट कॅनाल, ब्रेसेस आणि अलायनर्स, डेंटल इम्प्लांट, मुलांचे दात, तातडीची तक्रार. कोणत्या सेवेबद्दल रेट हवे?",
-rates:"रेट तपासणीनुसार ठरतात. अंदाजे: तपासणी ₹300 पासून, क्लीनिंग ₹800 पासून. (नमुना रेट - खरे रेट क्लिनिक ठरवेल) अचूक रेटासाठी तुमची तक्रार सांगा, क्लिनिक उत्तर देईल.",
-addr:"पत्ता: ओंकार हाइट्स, प्लॉट नं. 10, मुख्य रस्ता, राधा हॉस्पिटल समोर, बस स्टॅन्ड जवळ, शिरपूर 425405. नकाशा: https://sagar-grv.github.io/shirpur-demos/omkar/",
-book1:"अपॉइंटमेंटसाठी तुमचे नाव आणि सोयीची तारीख-वेळ सांगा.",
-book2:"धन्यवाद! तुमची विनंती क्लिनिककडे पाठवली आहे. क्लिनिक लवकरच वेळ निश्चित करून उत्तर देईल. तातडीची तक्रार असल्यास कॉल करा: 99606 85996",
-sorry:"क्षमस्व, हे मला समजले नाही. तुम्ही विचारू शकता: वेळा, सेवा, रेट, पत्ता, अपॉइंटमेंट. किंवा 'माणूस' टायप करा - क्लिनिकचा माणूस उत्तर देईल.",
-human:"ठीक आहे, तुमचा मेसेज क्लिनिकच्या माणसाकडे पाठवला आहे. ते लवकरच स्वतः उत्तर देतील.",
-emg:"तातडीची तक्रार असल्यास कृपया थेट कॉल करा: 99606 85996. किंवा तुमची तक्रार आणि नाव लिहा, क्लिनिक प्राध्यान्यानं उत्तर देईल."
+greet:"Hello! Welcome to Omkar Dental Clinic. I'm the automated assistant. Ask me about our hours, services, rates, or booking an appointment.",
+hours:"Our hours: 10 AM to 2 PM and 5 PM to 9 PM. Closed on Sundays. (Sample text - real hours will be filled in by the clinic)",
+services:"Our services: check-ups & cleaning, fillings & root canals, braces & aligners, dental implants, kids' dentistry, and emergency care. Which service would you like rates for?",
+rates:"Rates depend on the treatment. Rough guide: check-up from ₹300, cleaning from ₹800. (Sample rates - the clinic sets the real ones) Tell us your problem and the clinic will quote the exact price.",
+addr:"Address: Omkar Heights, Plot No. 10, Main Road, opposite Radha Hospital, near Bus Stand, Shirpur 425405. Map: https://sagar-grv.github.io/shirpur-demos/omkar/",
+book1:"To book an appointment, please tell me your name and your preferred date and time.",
+book2:"Thank you! Your request has been sent to the clinic. They will confirm your time shortly. For an emergency, call: 99606 85996",
+sorry:"Sorry, I didn't understand that. You can ask me about: hours, services, rates, address, or booking. Or type 'human' and someone from the clinic will reply.",
+human:"Sure, your message has been passed to the clinic staff. They will reply to you personally soon.",
+emg:"For an emergency, please call directly: 99606 85996. Or write your problem and name here, and the clinic will prioritise your case."
 };
-const CH=[["वेळा काय?","hours"],["सेवा आणि रेट","services"],["अपॉइंटमेंट घ्या","book"],["पत्ता कुठे?","addr"]];
+const CH=[["What are your hours?","hours"],["Services & rates","services"],["Book an appointment","book"],["Where are you located?","addr"]];
 const row=document.getElementById('row'),chips=document.getElementById('chips'),q=document.getElementById('q');
 let mode=null;
 function ts(){const d=new Date();return d.getHours()+":"+String(d.getMinutes()).padStart(2,'0')}
@@ -62,14 +62,14 @@ function bot(k){typing(()=>add(B[k],'bot'))}
 function reply(txt){
  const s=txt.toLowerCase();
  if(mode==='book'){mode=null;return bot('book2')}
- if(/(वेळ|टाइम|time|hour|कधी|उघड)/.test(s))return bot('hours');
- if(/(रेट|किंमत|price|cost|fee|फी|चार्ज)/.test(s))return bot('rates');
- if(/(सेवा|सर्विस|service|ट्रीटमेंट|उपचार)/.test(s))return bot('services');
- if(/(पत्ता|कुठे|address|location|लोकेशन|मार्ग|नकाशा)/.test(s))return bot('addr');
- if(/(अपॉइंटमेंट|appoint|बुक|book|वेळ घे|भेट)/.test(s)){mode='book';return bot('book1')}
- if(/(माणूस|human|मालक|डॉक्टर|doctor|संचालक)/.test(s))return bot('human');
- if(/(दुख|तातडी|emergency|दाह|सूज)/.test(s))return bot('emg');
- if(/(हाय|हॅलो|नमस्कार|hi|hello|hey)/.test(s))return bot('greet');
+ if(/(hour|time|open|timing|when)/.test(s))return bot('hours');
+ if(/(rate|price|cost|fee|charge|charge)/.test(s))return bot('rates');
+ if(/(service|treat|clean|braces|implant|filling)/.test(s))return bot('services');
+ if(/(address|where|location|map|direction|reach)/.test(s))return bot('addr');
+ if(/(appoint|book|slot|visit|schedule)/.test(s)){mode='book';return bot('book1')}
+ if(/(human|person|owner|doctor|staff|someone)/.test(s))return bot('human');
+ if(/(pain|emergency|urgent|swelling|hurts)/.test(s))return bot('emg');
+ if(/(hi|hello|hey|namaste|good)/.test(s))return bot('greet');
  return bot('sorry');
 }
 CH.forEach(([t,k])=>{const b=document.createElement('button');b.className='chip';b.textContent=t;b.onclick=()=>{add(t,'me');if(k==='book'){mode='book';bot('book1')}else bot(k)};chips.appendChild(b)});

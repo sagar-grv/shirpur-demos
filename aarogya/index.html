@@ -1,102 +1,120 @@
-<!doctype html><html lang="mr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Aarogyasukh Hospital &amp; Wellness Center - नमुना डिझाइन</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aarogyasukh Hospital &amp; Wellness Center, Shirpur - Sample Design</title>
 <meta name="description" content="Aarogyasukh Hospital and Wellness Center, Shirpur. Sample design.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Hospital","name":"Aarogyasukh Hospital & Wellness Center","address":{"@type":"PostalAddress","addressLocality":"Shirpur","addressRegion":"Maharashtra","postalCode":"425405","addressCountry":"IN"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"105"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi:ital@0;1&family=Mukta:wght@300;400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;600&family=Marcellus&display=swap" rel="stylesheet">
 <style>
 :root{--sage:#eef4ec;--deep:#245c3f;--terra:#c2703e;--line:#d5e2d3}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
 body{background:var(--sage);color:var(--deep);font-family:'Mukta',sans-serif;line-height:1.65;padding-bottom:76px}
-.bar{background:var(--deep);color:#dcecdf;text-align:center;padding:9px 14px;font-size:13.5px}
+.bar{background:var(--deep);color:#dcecdf;text-align:center;padding:9px 14px;font-size:13px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(238,244,236,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{max-width:1020px;margin:0 auto;padding:15px 24px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+nav .logo{font-family:'Marcellus',serif;font-size:19px;white-space:nowrap}
+nav a.wa{color:var(--deep);text-decoration:none;font-size:14px;font-weight:600;border-bottom:1.5px solid var(--terra);white-space:nowrap}
 .wrap{max-width:1020px;margin:0 auto;padding:0 24px}
-.hero{padding:60px 0 46px;text-align:center;position:relative}
-.hero .ay{font-size:14px;letter-spacing:.3em;color:var(--terra);font-weight:600;margin-bottom:16px}
-h1{font-family:'Tiro Devanagari Marathi',serif;font-weight:400;font-size:clamp(36px,5.6vw,58px);line-height:1.3}
+.hero{padding:64px 0 48px;text-align:center;position:relative}
+.hero .ay{font-size:12.5px;letter-spacing:.3em;color:var(--terra);font-weight:600;margin-bottom:18px;text-transform:uppercase}
+h1{font-family:'Marcellus',serif;font-weight:400;font-size:clamp(36px,5.8vw,58px);line-height:1.22}
 h1 em{font-style:normal;color:var(--terra)}
-.hero p.sub{max-width:50ch;margin:18px auto 26px;font-size:17px;font-weight:300}
-.rate{display:inline-flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:99px;padding:8px 20px;font-size:15px;margin-bottom:26px}
+.hero p.sub{max-width:52ch;margin:20px auto 28px;font-size:17.5px;font-weight:300;color:#3f5c4a}
+.rate{display:inline-flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:99px;padding:9px 22px;font-size:15px;margin-bottom:28px}
 .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;text-decoration:none;font-weight:600;padding:14px 28px;border-radius:12px;font-size:16px;transition:transform .18s,box-shadow .18s}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:14px 30px;border-radius:12px;font-size:15.5px;transition:transform .18s,box-shadow .18s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(36,92,63,.18)}
 .btn.solid{background:var(--deep);color:#fff}
 .btn.ghost{border:1.5px solid var(--terra);color:var(--terra)}
-section{padding:50px 0}
-h2{font-family:'Tiro Devanagari Marathi',serif;font-weight:400;font-size:clamp(28px,3.8vw,38px);margin-bottom:6px}
-.en{color:#7d9a86;font-size:15px;margin-bottom:28px;font-style:italic}
+section{padding:54px 0}
+label.sec{display:block;text-align:center;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--terra);font-weight:600;margin-bottom:10px}
+h2{font-family:'Marcellus',serif;font-weight:400;font-size:clamp(28px,3.8vw,40px);margin-bottom:8px}
+h2.c{text-align:center}
+.sub2{text-align:center;color:#7d9a86;font-size:15.5px;margin-bottom:32px;max-width:56ch;margin-left:auto;margin-right:auto}
 .svc{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.svc a{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 20px;text-decoration:none;color:var(--deep);transition:transform .18s,box-shadow .18s}
+.svc a{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 20px;text-decoration:none;color:var(--deep);transition:transform .18s,box-shadow .18s}
 .svc a:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(36,92,63,.12)}
 .svc svg{flex:none;width:40px;height:40px;margin-top:2px}
-.svc b{display:block;font-size:17.5px;margin-bottom:3px}
+.svc b{display:block;font-size:17px;margin-bottom:4px}
 .svc span{font-size:14px;color:#5d7c68;font-weight:300}
-.band{background:var(--deep);color:#dcecdf;border-radius:18px;padding:48px 40px;text-align:center}
+.band{background:var(--deep);color:#dcecdf;border-radius:18px;padding:52px 40px;text-align:center}
 .band h2{color:#fff}
 .band p{max-width:56ch;margin:10px auto 0;font-weight:300}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
-.steps div{background:rgba(255,255,255,.08);border-radius:12px;padding:18px 16px}
-.steps b{display:block;color:#ffd9bf;margin-bottom:4px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+.steps div{background:rgba(255,255,255,.08);border-radius:12px;padding:20px 18px}
+.steps .n{display:block;font-family:'Marcellus',serif;color:#ffd9bf;font-size:24px;margin-bottom:6px}
+.steps b{display:block;color:#ffd9bf;margin-bottom:4px;font-size:15.5px}
 .steps span{font-size:13.5px}
 .info{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.info div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 20px}
-.info b{display:block;font-size:16.5px;margin-bottom:6px}
+.info div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px 22px}
+.info b{display:block;font-size:16.5px;margin-bottom:8px}
 .info span{font-size:14.5px;color:#5d7c68;font-weight:300}
-.loc{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 30px}
-.loc p{font-weight:300;color:#3f5c4a}
-.foot{text-align:center;color:#93ac99;font-size:13.5px;padding:32px 18px 42px}
-.sticky{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;padding:10px 14px;background:rgba(238,244,236,.96);border-top:1px solid var(--line)}
-.sticky a{flex:1;text-align:center}
+.loc{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:18px;padding:32px 30px}
+.loc p{font-weight:300;color:#3f5c4a;font-size:16px}
+.foot{text-align:center;color:#93ac99;font-size:13px;padding:34px 18px 44px;line-height:1.8}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:10px 14px;background:rgba(238,244,236,.96);border-top:1px solid var(--line)}
+.sticky a{flex:1;text-align:center;padding:13px 10px}
 .rv{opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s}
 .rv.in{opacity:1;transform:none}
-@media(max-width:760px){.svc{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.info{grid-template-columns:1fr}}
+@media(max-width:760px){.svc,.steps,.info{grid-template-columns:1fr}}
 @media(min-width:761px){.sticky{display:none}body{padding-bottom:0}}
 </style></head><body>
-<div class="bar">नमुना डिझाइन - ही तुमची लाइव्ह वेबसाइट नाही · Sample design, not your live site</div>
+<div class="bar">Sample design - not the hospital's live website yet</div>
+<header class="top"><nav>
+<span class="logo">Aarogyasukh</span>
+<a class="wa" href="https://wa.me/918055996777">WhatsApp →</a>
+</nav></header>
 <header class="hero"><div class="wrap">
-<div class="ay">AAROGYASUKH · SHIRPUR</div>
-<h1>आयुर्वेद, पंचकर्म, होमिओपथी -<br><em>एकाच ठिकाणी.</em></h1>
-<p class="sub">शहादा रोड, शिरपूर येथील हॉस्पिटल आणि वेलनेस सेंटर. मुळापासून उपचार, शांत वातावरण, अनुभवी मार्गदर्शन.</p>
-<div class="rate">★ <b>4.9</b> · Google वर 105 रिव्ह्यू</div>
-<div class="cta"><a class="btn solid" href="https://wa.me/918055996777">WhatsApp वर अपॉइंटमेंट</a><a class="btn ghost" href="tel:+918055996777">कॉल करा</a></div>
-<div style="margin-top:30px"><svg width="240" height="70" viewBox="0 0 240 70" fill="none" role="img" aria-label="Leaf ornament">
+<div class="ay">Aarogyasukh · Shirpur</div>
+<h1>Ayurveda, Panchakarma, Homeopathy -<br><em>all in one place.</em></h1>
+<p class="sub">A hospital and wellness center on Shahada Road, Shirpur. Root-cause treatment, a calm setting, experienced guidance.</p>
+<div class="rate">★ <b>4.9</b> · 105 Google reviews</div>
+<div class="cta"><a class="btn solid" href="https://wa.me/918055996777">Book on WhatsApp</a><a class="btn ghost" href="tel:+918055996777">Call the hospital</a></div>
+<div style="margin-top:32px"><svg width="240" height="70" viewBox="0 0 240 70" fill="none" role="img" aria-label="Leaf ornament">
 <path d="M120 58 C120 30 104 16 84 12 C88 36 100 52 120 58z" stroke="#245c3f" stroke-width="2.5" fill="none"/>
 <path d="M120 58 C120 30 136 16 156 12 C152 36 140 52 120 58z" stroke="#c2703e" stroke-width="2.5" fill="none"/>
 <path d="M120 58 v10" stroke="#245c3f" stroke-width="2.5" stroke-linecap="round"/>
 <circle cx="66" cy="34" r="2.5" fill="#c2703e"/><circle cx="174" cy="34" r="2.5" fill="#245c3f"/>
 </svg></div>
 </div></header>
-<section class="rv"><div class="wrap"><h2>उपचार आणि सेवा</h2><p class="en">Treatments and care</p>
+<section class="rv"><div class="wrap">
+<label class="sec">Treatments</label>
+<h2 class="c">Care from the root cause</h2>
+<p class="sub2">Tap any treatment to ask about it on WhatsApp.</p>
 <div class="svc">
-<a href="https://wa.me/918055996777"><svg viewBox="0 0 40 40" fill="none"><path d="M20 32 C20 16 12 8 4 6 C7 20 12 28 20 32z" stroke="#245c3f" stroke-width="2"/><path d="M20 32 C20 16 28 8 36 6 C33 20 28 28 20 32z" stroke="#c2703e" stroke-width="2"/></svg><span><b>आयुर्वेदिक सल्ला</b><span>मुळापासून कारण शोधून उपचार</span></span></a>
-<a href="https://wa.me/918055996777"><svg viewBox="0 0 40 40" fill="none"><path d="M10 18 h20 M14 18 v10 a6 6 0 0 0 12 0 v-10 M20 6 v8" stroke="#245c3f" stroke-width="2" stroke-linecap="round"/></svg><span><b>पंचकर्म</b><span>संपूर्ण डिटॉक्स थेरपी</span></span></a>
-<a href="https://wa.me/918055996777"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="12" stroke="#c2703e" stroke-width="2"/><circle cx="20" cy="20" r="4" fill="#245c3f"/></svg><span><b>होमिओपथी</b><span>हळुवार, दीर्घकालीन काळजी</span></span></a>
-<a href="https://wa.me/918055996777"><svg viewBox="0 0 40 40" fill="none"><path d="M20 8 v24 M8 20 h24" stroke="#245c3f" stroke-width="2.5" stroke-linecap="round"/></svg><span><b>जनरल प्रॅक्टिस</b><span>रोजच्या आजारांसाठी</span></span></a>
-<a href="https://wa.me/918055996777"><svg viewBox="0 0 40 40" fill="none"><path d="M8 26 q12 -16 24 0" stroke="#c2703e" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="14" r="4" stroke="#245c3f" stroke-width="2"/></svg><span><b>वेलनेस प्रोग्राम</b><span>आहार आणि जीवनशैली मार्गदर्शन</span></span></a>
-<a href="https://wa.me/918055996777"><svg viewBox="0 0 40 40" fill="none"><path d="M10 28 q10 -20 20 0 M14 28 v6 M26 28 v6" stroke="#245c3f" stroke-width="2" stroke-linecap="round"/></svg><span><b>अभ्यंग आणि थेरपी</b><span>आराम आणि रिकव्हरी</span></span></a>
+<a href="https://wa.me/918055996777"><svg viewBox="0 0 40 40" fill="none"><path d="M20 32 C20 16 12 8 4 6 C7 20 12 28 20 32z" stroke="#245c3f" stroke-width="2"/><path d="M20 32 C20 16 28 8 36 6 C33 20 28 28 20 32z" stroke="#c2703e" stroke-width="2"/></svg><span><b>Ayurvedic consultation</b><span>Treatment that finds the root cause</span></span></a>
+<a href="https://wa.me/918055996777"><svg viewBox="0 0 40 40" fill="none"><path d="M10 18 h20 M14 18 v10 a6 6 0 0 0 12 0 v-10 M20 6 v8" stroke="#245c3f" stroke-width="2" stroke-linecap="round"/></svg><span><b>Panchakarma</b><span>Complete detox therapy</span></span></a>
+<a href="https://wa.me/918055996777"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="12" stroke="#c2703e" stroke-width="2"/><circle cx="20" cy="20" r="4" fill="#245c3f"/></svg><span><b>Homeopathy</b><span>Gentle, long-term care</span></span></a>
+<a href="https://wa.me/918055996777"><svg viewBox="0 0 40 40" fill="none"><path d="M20 8 v24 M8 20 h24" stroke="#245c3f" stroke-width="2.5" stroke-linecap="round"/></svg><span><b>General practice</b><span>For everyday illnesses</span></span></a>
+<a href="https://wa.me/918055996777"><svg viewBox="0 0 40 40" fill="none"><path d="M8 26 q12 -16 24 0" stroke="#c2703e" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="14" r="4" stroke="#245c3f" stroke-width="2"/></svg><span><b>Wellness programs</b><span>Diet and lifestyle guidance</span></span></a>
+<a href="https://wa.me/918055996777"><svg viewBox="0 0 40 40" fill="none"><path d="M10 28 q10 -20 20 0 M14 28 v6 M26 28 v6" stroke="#245c3f" stroke-width="2" stroke-linecap="round"/></svg><span><b>Abhyanga &amp; therapy</b><span>Rest and recovery</span></span></a>
 </div>
-<p style="font-size:13.5px;color:#93ac99;margin-top:14px">नमुना मजकूर. खरी सेवा-यादी हॉस्पिटलकडून भरली जाईल.</p>
+<p style="font-size:13px;color:#93ac99;margin-top:16px;text-align:center">Sample content. The real service list will be filled in with the hospital.</p>
 </div></section>
 <section class="rv"><div class="wrap"><div class="band">
-<h2>कसे सुरू होते?</h2>
-<p>पहिल्या भेटीत तपासणी आणि सल्ला, नंतर तुमच्या शरीराला शक्य ती योजना.</p>
+<label class="sec" style="color:#ffd9bf">How it works</label>
+<h2>Your first visit, step by step</h2>
+<p>An examination and consultation on your first visit, then a plan that fits your body.</p>
 <div class="steps">
-<div><b>पायरी १</b><span>WhatsApp वर वेळ घ्या</span></div>
-<div><b>पायरी २</b><span>तपासणी आणि सल्ला</span></div>
-<div><b>पायरी ३</b><span>उपचारयोजना सुरू</span></div>
+<div><span class="n">1</span><b>Book on WhatsApp</b><span>Pick a time that suits you</span></div>
+<div><span class="n">2</span><b>Examination &amp; advice</b><span>A full first-visit assessment</span></div>
+<div><span class="n">3</span><b>Treatment plan begins</b><span>A plan made for your body</span></div>
 </div>
 </div></div></section>
-<section class="rv"><div class="wrap"><h2>माहिती</h2><p class="en">Before you visit</p>
+<section class="rv"><div class="wrap">
+<label class="sec">Visit</label>
+<h2 class="c">Before you come</h2>
+<p class="sub2">Everything you need to plan your visit.</p>
 <div class="info">
-<div><b>पत्ता</b><span>शहादा रोड, शिरपूर 425405</span></div>
-<div><b>अपॉइंटमेंट</b><span>WhatsApp वर बुक करा</span></div>
-<div><b>वेळा</b><span>[हॉस्पिटलकडून घ्यायच्या]</span></div>
+<div><b>Address</b><span>Shahada Road, Shirpur 425405</span></div>
+<div><b>Appointments</b><span>Book on WhatsApp, get your time right away</span></div>
+<div><b>Hours</b><span>[To be confirmed with the hospital]</span></div>
 </div>
 </div></section>
 <section class="rv" style="padding-top:0"><div class="wrap"><div class="loc">
-<p><b>येण्याचा मार्ग:</b> शहादा रोड, शिरपूर, महाराष्ट्र 425405</p>
-<a class="btn solid" href="https://www.google.com/maps/search/?api=1&query=Aarogyasukh+Hospital+and+wellness+center+%7C+General+Practice+%7C+Ayurved+%7C+Panchakarma+%7C+Homeopathy+%7C&query_place_id=ChIJGXzoY2Yz3zsRn3zz1eYOoy0">नकाशावर पहा →</a>
+<p><b>Getting here:</b> Shahada Road, Shirpur, Maharashtra 425405</p>
+<a class="btn solid" href="https://www.google.com/maps/search/?api=1&query=Aarogyasukh+Hospital+and+wellness+center+%7C+General+Practice+%7C+Ayurved+%7C+Panchakarma+%7C+Homeopathy+%7C&query_place_id=ChIJGXzoY2Yz3zsRn3zz1eYOoy0">Open in Maps →</a>
 </div></div></section>
-<div class="sticky"><a class="btn solid" href="https://wa.me/918055996777">WhatsApp</a><a class="btn ghost" href="tel:+918055996777">कॉल</a></div>
-<footer class="foot">Sample design prepared free for Aarogyasukh Hospital &amp; Wellness Center · Public Google listing data only</footer>
+<div class="sticky"><a class="btn solid" href="https://wa.me/918055996777">WhatsApp</a><a class="btn ghost" href="tel:+918055996777">Call</a></div>
+<footer class="foot">Sample design prepared free for Aarogyasukh Hospital &amp; Wellness Center · Built from public Google listing data only</footer>
 <script>const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el));</script>
 </body></html>

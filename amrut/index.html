@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amrut Jewellers, Shirpur - Sample Design</title>
+<meta name="description" content="Amrut Jewellerys Nandurbarkar Saraf, Shirpur. Local jewellers since 1950. Ask about designs on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%239c6b12'/><text x='50' y='66' font-size='48' text-anchor='middle' fill='white' font-family='Georgia'>A</text></svg>">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#fdf8ee;--ink:#2a1608;--mut:#7a6248;--acc:#9c6b12;--line:#efe1c3;--tint:#f7ecd2;--deep:#231105;--r:18px}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1.02rem/1.65 'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.kick{font:600 .72rem/1 'Inter',system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--acc)}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:560;line-height:1.08;letter-spacing:-.01em}
+h1{font-size:clamp(2.5rem,5.6vw,4.1rem);margin:.9rem 0 1.1rem}
+h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:.7rem 0 .6rem}
+h1 em,h2 em{font-style:italic;color:var(--acc)}
+.sub{color:var(--mut);font-size:1.08rem;max-width:46ch}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--acc);color:#fff;font:600 .95rem 'Inter',system-ui,sans-serif;padding:.85rem 1.5rem;border-radius:99px;transition:transform .25s,box-shadow .25s;box-shadow:0 6px 18px #9c6b1226}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px #9c6b1226}
+.ghost{display:inline-flex;align-items:center;font:600 .95rem 'Inter',system-ui,sans-serif;padding:.85rem 1.3rem;border-radius:99px;border:1px solid var(--line);color:var(--ink);transition:border-color .25s}
+.ghost:hover{border-color:var(--acc)}
+.ribbon{background:var(--deep);color:#fffdf8;text-align:center;font:500 .78rem 'Inter',system-ui,sans-serif;padding:.45rem 1rem;letter-spacing:.02em}
+.nav{position:sticky;top:0;z-index:50;background:#fdf8eeee;backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.nav.sc{border-color:var(--line);box-shadow:0 2px 18px #0001}
+.navi{display:flex;align-items:center;justify-content:space-between;padding:.9rem 0}
+.brand{font-family:'Fraunces',Georgia,serif;font-weight:560;font-size:1.15rem}
+.links{display:flex;gap:1.6rem;font:500 .88rem 'Inter',system-ui,sans-serif;color:var(--mut)}
+.links a:hover{color:var(--ink)}
+.nav .btn{padding:.6rem 1.15rem;font-size:.85rem}
+@media(max-width:760px){.links{display:none}}
+.hero{padding:4.5rem 0 5rem}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:3.2rem;align-items:center}
+.split.rev .hp{order:-1}
+.hp{border-radius:var(--r);overflow:hidden;aspect-ratio:4/4.6;box-shadow:0 24px 60px -20px #9c6b1226}
+.hp img{animation:kb 22s ease-out forwards}
+@keyframes kb{from{transform:scale(1.09)}to{transform:scale(1)}}
+.cta{display:flex;gap:.8rem;margin-top:1.8rem;flex-wrap:wrap}
+.full{position:relative;min-height:82vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.full .bgimg{position:absolute;inset:0}
+.full .bgimg img{animation:kb 24s ease-out forwards}
+.full .ov{position:absolute;inset:0;background:linear-gradient(180deg,#0006 0%,#0003 40%,#000c 100%)}
+.full .hc{position:relative;z-index:2;padding:0 0 4rem;width:100%}
+.full .sub{color:#ffffffcc}
+.full .kick{color:#9c6b12}
+.full h1 em{color:#9c6b12}
+.full .ghost{color:#fff;border-color:#ffffff55}
+.full .ghost:hover{border-color:#fff}
+.dark{background:;color:}
+.dark .sub,.dark .mut{color:}
+.facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facti{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+.facti>div{padding:1.6rem 1rem}
+.facti b{display:block;font-family:'Fraunces',Georgia,serif;font-size:1.7rem;font-weight:560}
+.facti span{font:500 .8rem 'Inter',system-ui,sans-serif;color:var(--mut);letter-spacing:.04em}
+section.block{padding:4.6rem 0}
+.svcs{list-style:none;margin-top:2.2rem;border-top:1px solid var(--line)}
+.svcs li{display:grid;grid-template-columns:3.4rem 1fr auto;gap:1.2rem;align-items:center;padding:1.25rem .4rem;border-bottom:1px solid var(--line);transition:background .25s}
+.svcs li:hover{background:var(--tint)}
+.num{font-family:'Fraunces',Georgia,serif;font-size:.95rem;color:var(--acc);font-weight:560}
+.svcs h3{font-size:1.18rem;font-weight:560}
+.svcs p{color:var(--mut);font-size:.92rem;margin-top:.15rem}
+.ask{font:600 .85rem 'Inter',system-ui,sans-serif;color:var(--acc);white-space:nowrap;border:1px solid var(--line);padding:.5rem 1rem;border-radius:99px;transition:all .25s}
+.ask:hover{background:var(--acc);color:#fff;border-color:var(--acc)}
+@media(max-width:560px){.svcs li{grid-template-columns:2.4rem 1fr}.ask{grid-column:2;justify-self:start}}
+.band{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.1rem}
+.band figure{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;position:relative}
+.band figure.tall{aspect-ratio:3/3.6}
+.band img{transition:transform .8s cubic-bezier(.2,.6,.2,1)}
+.band figure:hover img{transform:scale(1.05)}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;margin-top:2.2rem;counter-reset:s}
+.steps li{border-top:2px solid var(--acc);padding-top:1.1rem}
+.steps h3{font-size:1.1rem;margin:.5rem 0 .3rem}
+.steps p{color:var(--mut);font-size:.93rem}
+.steps .n{font-family:'Fraunces',Georgia,serif;color:var(--acc);font-weight:560}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.faq{max-width:760px;margin:2rem auto 0}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:1.15rem .2rem;font-family:'Fraunces',Georgia,serif;font-weight:560;font-size:1.12rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--acc);font-size:1.4rem;font-family:'Inter',system-ui,sans-serif;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--mut);padding:0 .2rem 1.2rem;max-width:60ch}
+.tick{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:.85rem 0;white-space:nowrap}
+.tick div{display:inline-block;animation:tick 26s linear infinite;font:600 .8rem 'Inter',system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+@keyframes tick{to{transform:translateX(-50%)}}
+.final{background:var(--deep);color:#fdfbf7;text-align:center;padding:5rem 1.4rem}
+.final h2{font-size:clamp(2rem,4vw,3rem)}
+.final p{color:#fdfbf7b8;max-width:52ch;margin:.8rem auto 0}
+.final .cta{justify-content:center}
+.final .ghost{color:#fdfbf7;border-color:#ffffff44}
+.addr{margin-top:2.6rem;padding-top:1.8rem;border-top:1px solid #ffffff22;font:500 .88rem 'Inter',system-ui,sans-serif;color:#fdfbf799;display:flex;gap:1.4rem;justify-content:center;flex-wrap:wrap}
+.addr a{text-decoration:underline;text-underline-offset:3px}
+.addr a:hover{color:#fff}
+footer{padding:1.6rem 1.4rem;text-align:center;font:400 .78rem 'Inter',system-ui,sans-serif;color:var(--mut)}
+.waf{position:fixed;right:18px;bottom:18px;z-index:60;width:54px;height:54px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px #0004;transition:transform .25s}
+.waf:hover{transform:scale(1.07)}
+.rev{transition:opacity .7s ease,transform .7s cubic-bezier(.2,.6,.2,1)}
+body.js .rev{opacity:0;transform:translateY(16px)}
+body.js .rev.in{opacity:1;transform:none}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:2rem}.split.rev .hp{order:0}.hp{aspect-ratio:4/3}.hero{padding:3rem 0 3.4rem}.facti>div{padding:1.2rem .4rem}}
+@media(prefers-reduced-motion:reduce){.rev{opacity:1;transform:none}.hp img,.full .bgimg img,.tick div{animation:none}}
+</style></head>
+<body>
+<div class="ribbon">Sample design concept - not the jeweller's live website yet</div>
+<header class="nav" id="nav"><div class="wrap navi">
+<a class="brand" href="#">Amrut Jewellers</a>
+<nav class="links"><a href="#services">Collections</a><a href="#visit">Visit</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="https://wa.me/919922228037?text=Hi%20Amrut%20Jewellers%21%20I%20saw%20your%20website.%20I%27d%20like%20to%20see%20your%20latest%20designs." target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+
+<section class="hero "><div class="wrap split">
+<div class="hc rev in">
+<p class="kick">Jewellers, Shirpur - since 1950</p>
+<h1>Gold that <em>families</em> pass down.</h1>
+<p class="sub">Amrut Jewellerys Nandurbarkar Saraf - a Shirpur name in jewellery since 1950, in Lohar Galli.</p>
+<div class="cta"><a class="btn" href="https://wa.me/919922228037?text=Hi%20Amrut%20Jewellers%21%20I%20saw%20your%20website.%20I%27d%20like%20to%20see%20your%20latest%20designs." target="_blank" rel="noopener">Ask on WhatsApp</a><a class="ghost" href="tel:+919922228037">Call the shop</a></div>
+</div>
+<figure class='hp rev'><img src='https://images.pexels.com/photos/12006824/pexels-photo-12006824.jpeg?auto=compress&cs=tinysrgb&w=1200' alt='Generic stock photo for layout'></figure>
+</div></section>
+
+<section class="facts"><div class="wrap facti">
+<div class="rev"><b>Since 1950</b><span>serving Shirpur families</span></div><div class="rev"><b>Lohar Galli</b><span>central Shirpur</span></div><div class="rev"><b>All occasions</b><span>weddings to festivals</span></div>
+</div></section>
+
+<section class="block" id="services"><div class="wrap">
+<p class="kick rev">Collections</p><h2 class="rev">Designs for every occasion</h2>
+<p class="sub rev">Tap any collection to ask for photos and today's rates on WhatsApp.</p>
+<ol class="svcs"><li class="rev"><span class="num">01</span><div><h3>Bridal sets</h3><p>Necklaces, earrings, full sets</p></div><a class="ask" href="https://wa.me/919922228037?text=Hi%20Amrut%20Jewellers%21%20I%20saw%20your%20website.%20I%27d%20like%20to%20ask%20about%20bridal%20jewellery%20sets." target="_blank" rel="noopener">Ask on WhatsApp</a></li><li class="rev"><span class="num">02</span><div><h3>Necklaces & chains</h3><p>Daily wear to festive</p></div><a class="ask" href="https://wa.me/919922228037?text=Hi%20Amrut%20Jewellers%21%20I%20saw%20your%20website.%20I%27d%20like%20to%20ask%20about%20necklaces%20and%20chains." target="_blank" rel="noopener">Ask on WhatsApp</a></li><li class="rev"><span class="num">03</span><div><h3>Rings & bangles</h3><p>Classic and modern</p></div><a class="ask" href="https://wa.me/919922228037?text=Hi%20Amrut%20Jewellers%21%20I%20saw%20your%20website.%20I%27d%20like%20to%20ask%20about%20rings%20or%20bangles." target="_blank" rel="noopener">Ask on WhatsApp</a></li><li class="rev"><span class="num">04</span><div><h3>Mangalsutra</h3><p>Traditional designs</p></div><a class="ask" href="https://wa.me/919922228037?text=Hi%20Amrut%20Jewellers%21%20I%20saw%20your%20website.%20I%27d%20like%20to%20ask%20about%20mangalsutra%20designs." target="_blank" rel="noopener">Ask on WhatsApp</a></li><li class="rev"><span class="num">05</span><div><h3>Gifts & small pieces</h3><p>For every budget</p></div><a class="ask" href="https://wa.me/919922228037?text=Hi%20Amrut%20Jewellers%21%20I%20saw%20your%20website.%20I%27d%20like%20to%20ask%20about%20a%20gift%20piece." target="_blank" rel="noopener">Ask on WhatsApp</a></li><li class="rev"><span class="num">06</span><div><h3>Custom orders</h3><p>Made to your design</p></div><a class="ask" href="https://wa.me/919922228037?text=Hi%20Amrut%20Jewellers%21%20I%20saw%20your%20website.%20I%27d%20like%20to%20ask%20about%20a%20custom%20order." target="_blank" rel="noopener">Ask on WhatsApp</a></li></ol>
+</div></section>
+
+<section class="block" style="padding-top:0"><div class="wrap band"><figure class='rev'><img src='https://images.pexels.com/photos/10347064/pexels-photo-10347064.jpeg?auto=compress&cs=tinysrgb&w=800' alt='Generic stock photo for layout' loading='lazy'></figure><figure class='rev tall'><img src='https://images.pexels.com/photos/14743768/pexels-photo-14743768.jpeg?auto=compress&cs=tinysrgb&w=800' alt='Generic stock photo for layout' loading='lazy'></figure><figure class='rev'><img src='https://images.pexels.com/photos/28144266/pexels-photo-28144266.jpeg?auto=compress&cs=tinysrgb&w=800' alt='Generic stock photo for layout' loading='lazy'></figure></div></section>
+
+<section class="block" id="visit" style="padding-top:1rem"><div class="wrap">
+<p class="kick rev">How it works</p><h2 class="rev">Choosing is simple</h2>
+<ol class="steps"><li class="rev"><span class="n">1</span><h3>Message the shop</h3><p>Tell them what you are looking for.</p></li><li class="rev"><span class="n">2</span><h3>See designs on WhatsApp</h3><p>Photos and today's rates, sent to your phone.</p></li><li class="rev"><span class="n">3</span><h3>Visit to finalise</h3><p>Come in, see it, and take it home.</p></li></ol>
+</div></section>
+
+<section class="block" id="faq" style="padding-top:0"><div class="wrap">
+<p class="kick rev" style="text-align:center">Questions</p><h2 class="rev" style="text-align:center">Common questions</h2>
+<div class="faq"><details class="rev"><summary>Do you make custom designs?</summary><p>Message the shop on WhatsApp with what you have in mind and they will tell you what is possible.</p></details><details class="rev"><summary>How do I get today's rate?</summary><p>Gold rates change daily. Tap any button and ask on WhatsApp.</p></details><details class="rev"><summary>Can I see designs before visiting?</summary><p>Yes. Ask on WhatsApp and the shop can share photos.</p></details><details class="rev"><summary>Where is the shop?</summary><p>Lohar Galli, Shirpur.</p></details></div>
+</div></section>
+
+<section class="final" id="contact"><div class="wrap rev">
+<h2>Your next occasion deserves a piece to remember.</h2><p>Message Amrut Jewellers, Shirpur, and see the designs.</p>
+<div class="cta"><a class="btn" href="https://wa.me/919922228037?text=Hi%20Amrut%20Jewellers%21%20I%20saw%20your%20website.%20I%27d%20like%20to%20see%20your%20latest%20designs." target="_blank" rel="noopener">Ask on WhatsApp</a><a class="ghost" href="tel:+919922228037">Call +91 99222 28037</a></div>
+<div class="addr"><span>Lohar Galli, Shirpur</span><span>Hours: [to be confirmed]</span><a href="https://www.google.com/maps/search/?api=1&query=Amrut+Jewellers+Shirpur" target="_blank" rel="noopener">Open in Google Maps</a></div>
+</div></section>
+
+<footer>Sample design concept, built from public online listings. Not the business's official website. Photos are generic stock (Pexels), shown for layout only - not the business's own.</footer>
+
+<a class="waf" href="https://wa.me/919922228037?text=Hi%20Amrut%20Jewellers%21%20I%20saw%20your%20website%20and%20have%20a%20question." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.2 1.1-1.7 1.2-.4 0-.9.2-3.1-.6-2.6-1-4.3-3.7-4.4-3.9-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.1c.1.2.1.4 0 .6l-.4.6c-.1.2-.3.4-.1.7.1.3.7 1.2 1.6 1.9 1.1.9 1.9 1.2 2.2 1.3.3.1.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .6-.2 1.1z"/></svg></a>
+
+<script>
+document.body.classList.add('js');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rev:not(.in)').forEach(function(el){io.observe(el)});
+addEventListener('scroll',function(){document.getElementById('nav').classList.toggle('sc',scrollY>10)},{passive:true});
+</script>
+</body></html>
